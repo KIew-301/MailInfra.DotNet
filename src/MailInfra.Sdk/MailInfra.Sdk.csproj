@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>MailInfra.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Nikita</Authors>
+    <Description>Minimal .NET client for the MailInfra transactional email API.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/REPLACE_ME/MailInfra.DotNet</RepositoryUrl>
+  </PropertyGroup>
+</Project>
